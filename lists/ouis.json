@@ -172,5 +172,11 @@
     "router_key": "135NDC6H5wzDDwxdEyAZAseYX5K63uVvB1i4n3ryAWNz4cxEf3T",
     "escrow_account": "GXQgKRGRgTkfuZsonY4uSsaeQMKTnCLvEbfJJtHDwfGv",
     "name": "Buoy.fish"
+  },
+  {
+    "id": 3766,
+    "router_key": "CHeNCmp5fGK8AJv6yQpe9ie1xAxUph5pRAgkWZAH7AuC",
+    "escrow_account": "6JziyF2mJwjLg6tjQAEVJ9iXP9RiyyFsi3rirXbjcNnd",
+    "name": "SkyNet IoT"
   }
 ]
